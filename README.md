@@ -12,7 +12,7 @@ Go to /android from the launcher. Start the phone, wait for the Android image an
 
 The full Android mode uses the publicly released [wasmdroid v0.0.1](https://github.com/Aditya1404Sal/wasmdroid/releases/tag/v0.0.1), by Aditya Salunkhe, and [unkernel](https://github.com/pithings/unkernel), plus the bundled LineageOS components. The official release archive was verified against its published SHA-256. The Worker serves only byte ranges of named release files, verifies each extracted page asset against a pinned SHA-256, and streams large system image/snapshot responses. It preserves upstream licensing information at /licenses.md, disables the guest network backend in the JS build, and adds an APKRunner return link. It does not proxy arbitrary addresses or access the upstream private asset bucket.
 
-Source: [wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) (MIT), [Android port](https://github.com/Aditya1404Sal/wasmdroid/tree/main/unkernel) and component licenses in the upstream release. [Build/deploy documentation](https://github.com/Aditya1404Sal/wasmdroid#build-and-deploy-outline). The full-mode UI retains upstream attribution.
+Source: [wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) (MIT), [Android port](https://github.com/Aditya1404Sal/wasmdroid/tree/main/unkernel) and component licenses in the upstream release. [Build/deploy documentation](https://github.com/Aditya1404Sal/wasmdroid#build-and-deploy-outline). The full-mode UI has APKRunner branding; upstream attribution, copyright, permission notices and source links are provided at /credits and /licenses.md.
 
 ## Lightweight mode (WineDroid)
 
